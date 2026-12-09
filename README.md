@@ -3,12 +3,16 @@
 A version of the [SPARQL qonsole](https://github.com/epimorphics/qonsole) that
 runs as a Rails engine
 
-> [!CAUTION]
-> While this project has not yet been replaced and should continue
-> to receive required bug fixes and any minor feature requests, future
-> development of qonsole will be done as part of the
-> [qonsole-sfc](https://github.com/epimorphics/qonsole-sfc) project.
-> (2022-07-04)
+> [!WARNING]
+> **Retired (2026-12).** This gem is no longer maintained and the repository is
+> archived. Its last user, [lr-landing](https://github.com/epimorphics/lr-landing),
+> replaced it with the `<epi-qonsole>` web component from
+> [`@epimorphics/qonsole`](https://github.com/epimorphics/qonsole) in v2.4.0
+> ([lr-landing#224](https://github.com/epimorphics/lr-landing/issues/224)).
+> Use that package for new work.
+>
+> The last release, 2.4.2, stays installable from the Epimorphics GitHub
+> Package Registry so older lr-landing releases can still be built.
 
 > [!IMPORTANT]
 > Gem dependencies are now recorded BOTH in the Gemfile, AND in the .gemspec,
